@@ -1,0 +1,9 @@
+{
+  "name": "暗記カード",
+  "short_name": "暗記カード",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#ffffff",
+  "icons": []
+}
